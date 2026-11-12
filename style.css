@@ -1,0 +1,271 @@
+/* 신세계L&B 와인 카탈로그 구조 + 이마트몰식 가격 표기.
+   흰 바탕, 따뜻한 잉크 하나, 버건디 포인트 하나, 할인율만 빨강. 그림자·그라디언트 없음. */
+:root {
+  --bg: #ffffff;
+  --g-alt: #f7f7f7;
+  --ink: #2a2a2a;
+  --ink-2: #4a4a4a;
+  --muted: #767676;
+  --line: #e5e5e5;
+  --line-2: #dcdcdc;
+  --accent: #7a1f2b;
+  --accent-ink: #ffffff;
+  --sale: #d42c28;
+  --r-sm: 2px;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --t-in: 150ms; --t-out: 120ms; --t-press: 90ms;
+  --c-red: #c0392b; --c-white: #9a6a00; --c-rose: #c64e60; --c-spark: #2f6f95; --c-sweet: #8a4b14; --c-mix: #767676;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #151314; --g-alt: #1f1c1d; --ink: #f1eeee; --ink-2: #d4cfcf; --muted: #a39d9d;
+    --line: #2f2b2c; --line-2: #3a3536; --accent: #e07a88; --accent-ink: #1a1012; --sale: #ff6b66;
+    --c-red: #ff7b6e; --c-white: #e6b84a; --c-rose: #f08aa0; --c-spark: #7ab8dc; --c-sweet: #d9955a; --c-mix: #a39d9d;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  background: var(--bg); color: var(--ink);
+  font: 400 16px/1.55 "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  letter-spacing: -0.01em; word-break: keep-all;
+}
+button, input, select { font: inherit; color: inherit; letter-spacing: inherit; }
+button { cursor: pointer; background: none; border: 0; padding: 0; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+[hidden] { display: none !important; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 16px; }
+@media (min-width: 900px) { .wrap { padding: 0 32px; } }
+.num { font-variant-numeric: tabular-nums; }
+
+/* 공통 움직임: 버튼은 hover에 1px 오르고, 누르면 1px 내려가며 .985 */
+.btn {
+  transition: transform var(--t-out) var(--ease), background-color var(--t-out) var(--ease), border-color var(--t-out) var(--ease), color var(--t-out) var(--ease);
+}
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover { transform: translateY(-1px); transition-duration: var(--t-in); }
+}
+.btn:active { transform: translateY(1px) scale(.985); transition-duration: var(--t-press); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+
+/* 헤더 */
+.top { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
+.top-row { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+.brand { font-size: 20px; font-weight: 600; letter-spacing: -0.02em; color: inherit; text-decoration: none; display: flex; align-items: center; gap: 10px; }
+.unofficial { font-size: 13px; font-weight: 400; color: var(--muted); }
+
+/* 첫 화면 */
+.intro { padding: 48px 0 32px; display: grid; gap: 8px; }
+.intro h1 { margin: 0; font-size: clamp(32px, 3vw + 18px, 48px); font-weight: 300; letter-spacing: -0.04em; line-height: 1.15; }
+.period { margin: 0; font-size: 16px; color: var(--ink-2); }
+.store { display: flex; align-items: center; gap: 12px; margin-top: 16px; }
+.store span { font-size: 14px; font-weight: 600; flex: 0 0 auto; }
+.store select {
+  height: 44px; min-width: 0; width: 100%; max-width: 280px; border: 1px solid var(--line-2); border-radius: var(--r-sm);
+  background: var(--bg); padding: 0 12px; font-size: 16px;
+}
+
+/* 필터 바 (L&B 와인 목록과 같은 구조) */
+.filterbar { background: var(--g-alt); display: grid; grid-template-columns: 1fr; }
+@media (min-width: 1100px) { .filterbar { grid-template-columns: 1fr 380px; } }
+.dd-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 640px) { .dd-row { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .dd-row { grid-template-columns: repeat(4, minmax(0, 180px)); padding-left: 12px; } }
+.dd { position: relative; min-width: 0; }
+.dd-btn {
+  width: 100%; height: 56px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 0 18px; font-size: 16px; font-weight: 500; text-align: left;
+}
+.dd-btn span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dd-btn b { color: var(--accent); font-weight: 600; margin-left: 4px; }
+.dd-btn i { flex: 0 0 auto; width: 8px; height: 8px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+.dd-btn[aria-expanded="true"] i { transform: translateY(2px) rotate(-135deg); }
+.dd-panel {
+  position: absolute; top: 100%; left: 0; z-index: 15; min-width: 100%; width: max-content; max-width: min(340px, calc(100vw - 32px));
+  max-height: 380px; overflow-y: auto; background: var(--bg); border: 1px solid var(--ink); padding: 6px 0;
+}
+.dd:nth-child(2n) .dd-panel { left: auto; right: 0; }
+@media (min-width: 640px) { .dd:nth-child(2n) .dd-panel { left: 0; right: auto; } }
+.opt { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 16px; font-size: 15px; cursor: pointer; }
+.opt:hover { background: var(--g-alt); }
+.opt input { width: 18px; height: 18px; margin: 0; accent-color: var(--accent); flex: 0 0 auto; }
+.opt .lbl { flex: 1; display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.opt small { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.dd-foot { border-top: 1px solid var(--line); margin-top: 6px; padding: 4px 16px 0; display: flex; justify-content: space-between; }
+.dd-foot [data-close] { color: var(--ink); font-weight: 600; margin-left: auto; }
+@media (min-width: 640px) { .dd-foot [data-close] { display: none; } .dd-foot:not(:has([data-clear])) { display: none; } }
+.dd-foot button { min-height: 44px; font-size: 14px; color: var(--muted); }
+
+.search { position: relative; background: #ececec; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .search { background: #262223; } }
+.search input {
+  width: 100%; height: 56px; border: 0; background: transparent; padding: 0 56px 0 24px; font-size: 16px; outline: none;
+}
+.search input:focus-visible { box-shadow: inset 0 0 0 2px var(--accent); }
+.search input::placeholder { color: var(--muted); }
+.search svg { position: absolute; right: 20px; top: 50%; transform: translateY(-50%); pointer-events: none; }
+
+.fi { width: 1.5em; line-height: 1em; border: 1px solid var(--line); flex: 0 0 auto; }
+
+/* 선택한 조건 */
+.active { display: flex; flex-wrap: wrap; gap: 8px; padding: 14px 0 0; }
+.pill { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 10px 0 12px; border: 1px solid var(--line-2); font-size: 14px; }
+.pill button { width: 24px; height: 24px; display: grid; place-items: center; color: var(--muted); font-size: 16px; }
+.pill button:hover { color: var(--ink); }
+.clear-all { font-size: 14px; color: var(--muted); text-decoration: underline; text-underline-offset: 4px; min-height: 34px; }
+
+/* 개수 · 정렬 */
+.toolbar { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; padding: 24px 0 16px; flex-wrap: wrap; }
+.summary { margin: 0; font-size: 15px; color: var(--ink-2); }
+.summary b { color: var(--accent); font-weight: 600; }
+.tools { display: flex; align-items: center; gap: 8px 20px; flex-wrap: wrap; }
+.sorts { display: flex; align-items: center; flex-wrap: wrap; }
+.sorts button { font-size: 14px; color: var(--muted); min-height: 44px; padding: 0 10px; position: relative; }
+.sorts button + button::before { content: ""; position: absolute; left: 0; top: 50%; height: 12px; margin-top: -6px; border-left: 1px solid var(--line-2); }
+.sorts button:last-child { padding-right: 0; }
+.sorts button.on { color: var(--ink); font-weight: 600; }
+.sorts button:hover { color: var(--ink); }
+
+/* 상품 목록 */
+.list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+@media (min-width: 720px) { .list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; } }
+@media (min-width: 1100px) { .list { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 36px; } }
+.item { display: flex; gap: 12px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.item-main { flex: 1; min-width: 0; }
+.kicker { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-bottom: 6px; font-size: 13px; color: var(--muted); }
+.ttag { display: inline-flex; align-items: center; height: 24px; padding: 0 6px; border: 1px solid currentColor; font-size: 13px; font-weight: 500; }
+.ttag.t-레드 { color: var(--c-red); } .ttag.t-화이트 { color: var(--c-white); } .ttag.t-로제 { color: var(--c-rose); }
+.ttag.t-스파클링 { color: var(--c-spark); } .ttag.t-주정강화\/디저트 { color: var(--c-sweet); } .ttag.t-혼합 { color: var(--c-mix); }
+.name { margin: 0; font-size: 16px; font-weight: 500; line-height: 1.4; letter-spacing: -0.02em; overflow-wrap: anywhere; }
+.meta { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+.prices { margin-top: 6px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 8px; font-variant-numeric: tabular-nums; }
+.rate { color: var(--sale); font-weight: 700; font-size: 16px; }
+.price { font-size: 17px; font-weight: 700; letter-spacing: -0.02em; }
+.plabel { font-size: 13px; color: var(--ink-2); }
+.was { font-size: 14px; color: var(--muted); text-decoration: line-through; }
+.empty { text-align: center; color: var(--muted); padding: 56px 0; margin: 0; }
+
+.notes { margin-top: 64px; padding: 24px 0 64px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); line-height: 1.7; }
+.notes p { margin: 0 0 6px; max-width: 62em; }
+.notes b { color: var(--ink-2); font-weight: 600; }
+
+/* 휴대폰 드롭다운 뒤 배경 */
+.scrim { position: fixed; inset: 0; background: rgba(20, 16, 17, .45); z-index: 20; }
+.btn { flex: 1; height: 52px; font-weight: 600; font-size: 16px; border-radius: var(--r-sm); }
+.btn--primary { flex: 2; background: var(--accent); color: var(--accent-ink); }
+.btn--secondary { border: 1px solid var(--line-2); }
+@media (hover: hover) and (pointer: fine) {
+  .btn--primary:hover { background: color-mix(in srgb, var(--accent) 86%, var(--ink)); }
+  .btn--secondary:hover { border-color: var(--ink); }
+}
+
+/* 휴대폰: 드롭다운 목록은 아래에서 올라오는 시트로 */
+@media (max-width: 639px) {
+  .dd-panel {
+    position: fixed; top: auto; left: 0; right: 0; bottom: 0; z-index: 25; width: auto; max-width: none; min-width: 0;
+    max-height: 70vh; border: 0; border-top: 1px solid var(--ink); padding: 8px 0 calc(8px + env(safe-area-inset-bottom));
+  }
+  .dd:nth-child(2n) .dd-panel { left: 0; right: 0; }
+  .dd-panel::before { content: attr(data-title); display: block; font-weight: 600; font-size: 17px; padding: 10px 16px 8px; }
+  .opt { min-height: 48px; }
+}
+
+/* 행사 고르기 · 끝난 행사 */
+.ended-note { margin: 4px 0 0; font-size: 14px; color: var(--sale); }
+.name a { color: inherit; text-decoration: none; }
+@media (hover: hover) and (pointer: fine) { .name a:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; } }
+
+/* 와인 상세 */
+.wine-head .kicker { margin-bottom: 4px; }
+.wine-head h1 { font-size: clamp(28px, 2.4vw + 16px, 40px); }
+.wine-flow { padding: 8px 0 24px; border-bottom: 1px solid var(--ink); }
+.flow-chart { display: block; width: 100%; max-width: 560px; height: auto; margin-top: 0; color: var(--accent); overflow: visible; }
+.flow-chart circle { fill: var(--accent); }
+.flow-chart text { font-family: inherit; fill: var(--ink); }
+.flow-chart .v { font-size: 14px; font-weight: 600; }
+.flow-chart .l { font-size: 13px; fill: var(--muted); }
+.flow-rank { margin: 12px 0 0; font-size: 14px; }
+.flow-rank a { color: var(--accent); text-underline-offset: 3px; }
+
+/* 와인 상세: 빈티지 × 행사 가격표 */
+.wt-wrap { overflow-x: auto; }
+.wtable { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.wtable thead th { padding: 12px 12px 12px 0; font-size: 13px; font-weight: 500; color: var(--muted); text-align: left; border-bottom: 1px solid var(--ink); white-space: nowrap; }
+.wtable thead th.cur { color: var(--ink); font-weight: 700; }
+.wtable td, .wtable tbody th { padding: 14px 12px 14px 0; vertical-align: top; text-align: left; border-bottom: 1px solid var(--line); }
+.wt-v { width: 6em; font-size: 16px; font-weight: 600; }
+.wt-v .muted { font-size: 13px; font-weight: 400; color: var(--muted); }
+.wt-p { min-width: 9em; }
+.wt-p b { font-size: 16px; }
+.wt-p .trend { margin-left: 4px; }
+.wt-p small { display: block; margin-top: 2px; font-size: 13px; color: var(--muted); }
+.wt-none { color: var(--line-2); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media (max-width: 479px) { .wt-ev { width: 5.5em; } .wt-v { width: 4.5em; font-size: 15px; } .wt-p b { font-size: 16px; } }
+
+/* 지난 장터 와인 (목록에 합쳐 보여줌, 담기 불가) */
+.evtag { display: inline-flex; align-items: center; height: 24px; padding: 0 6px; background: var(--g-alt); color: var(--ink-2); font-size: 13px; font-weight: 600; }
+.item.past .name, .item.past .prices { color: var(--ink-2); }
+.item.past .price { font-weight: 600; }
+.past-note { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+
+/* 지난 장터 대비: ▲ 오름 / ▼ 내림 / NEW */
+.trend { align-self: center; font-size: 13px; font-weight: 700; line-height: 1; cursor: default; }
+.trend.up { color: var(--sale); }
+.trend.down { color: var(--c-spark); }
+.ext-btn { justify-self: start; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-top: 8px; padding: 0 16px; border: 1px solid var(--line-2); color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 500; transition: transform var(--t-out) var(--ease), border-color var(--t-out) var(--ease); }
+@media (hover: hover) and (pointer: fine) { .ext-btn:hover { border-color: var(--ink); transform: translateY(-1px); transition-duration: var(--t-in); } }
+.ext-btn:active { transform: translateY(1px) scale(.985); transition-duration: var(--t-press); }
+
+/* 판매처 · 달 */
+:root { --s-emart: var(--accent); --s-gs25: #1f6fb2; --s-seven: #2e7d4f; }
+.stag { display: inline-flex; align-items: center; height: 24px; padding: 0 6px; font-size: 13px; font-weight: 600; color: #fff; background: var(--s-emart); }
+.stag.s-gs25 { background: var(--s-gs25); }
+.stag.s-seven { background: var(--s-seven); }
+.item.past .name, .item.past .prices { color: var(--ink-2); }
+.ln.s-emart { color: var(--s-emart); } .ln.s-gs25 { color: var(--s-gs25); } .ln.s-seven { color: var(--s-seven); }
+.flow-chart .ln text { fill: currentColor; }
+.legend { display: flex; gap: 16px; margin: 4px 0 0; font-size: 13px; color: var(--ink-2); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 12px; height: 3px; background: currentColor; }
+.legend .s-emart i { background: var(--s-emart); } .legend .s-gs25 i { background: var(--s-gs25); } .legend .s-seven i { background: var(--s-seven); }
+.wt-s { width: 7em; }
+.wtable tr.wt-first > * { border-top: 1px solid var(--line-2); }
+.wt-v { white-space: nowrap; }
+@media (max-width: 479px) { .wt-p { min-width: 7.5em; } .wt-s { width: auto; } }
+
+/* 와인 상세: 빈티지 고르기 · 요약 · 차트 · 판매 내역 */
+.wine-flow { padding: 0 0 12px; border-bottom: 0; }
+.wchart { margin: 0 0 28px; padding: 12px 8px 8px; background: var(--g-alt); }
+.wchart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.wchart .grid { stroke: var(--line); stroke-width: 1; }
+.wchart text { font-family: inherit; fill: var(--muted); }
+.wchart .v { font-size: 13px; font-weight: 600; fill: currentColor; }
+.wchart .l { font-size: 12px; }
+.wchart .lowtag { font-size: 12px; font-weight: 700; fill: var(--ink); }
+.wchart .legend { margin: 6px 8px 2px; }
+.whist { list-style: none; margin: 0; padding: 0; }
+.whist li { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 8px 0; font-variant-numeric: tabular-nums; }
+.whist li b { min-width: 7.5em; font-size: 16px; }
+.whist .hm { color: var(--ink-2); font-size: 14px; }
+.whist li small { flex-basis: 100%; font-size: 13px; color: var(--muted); }
+@media (min-width: 640px) { .whist li small { flex-basis: auto; } }
+.whist li.low b { color: var(--accent); }
+.lowmark { display: inline-flex; align-items: center; height: 22px; padding: 0 6px; background: var(--accent); color: var(--accent-ink); font-size: 12px; font-weight: 700; }
+.vblock { padding: 24px 0 20px; border-bottom: 1px solid var(--line); }
+.vblock:first-child { border-top: 1px solid var(--ink); }
+.vblock h2 { margin: 0 0 6px; font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.vsum { margin: 0 0 12px; font-size: 14px; color: var(--ink-2); line-height: 1.7; font-variant-numeric: tabular-nums; }
+.vsum b { color: var(--ink); font-size: 15px; }
+.vsum b.up { color: var(--sale); }
+.vsum span { color: var(--muted); font-size: 13px; }
+.vblock .wchart { margin: 0 0 12px; }
+.vpick { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.vpick span { font-size: 14px; font-weight: 600; }
+.vpick select { height: 44px; min-width: 180px; padding: 0 36px 0 12px; border: 1px solid var(--line-2); background: var(--bg); color: var(--ink); font: inherit; font-size: 15px; border-radius: var(--r-sm); }
+.vblock[hidden] + .vblock:not([hidden]), .vblock:not([hidden]) { border-top-color: var(--ink); }
+.vblock h2 { display: flex; align-items: center; gap: 8px; font-size: 18px; }
+.vblock h2 i, .legend i { display: inline-block; width: 12px; height: 3px; }
+.vblock:first-child { border-top: 1px solid var(--line); }
+.wchart circle { cursor: default; }

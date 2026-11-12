@@ -1,0 +1,974 @@
+{
+ "seven:138790": {
+  "key": null,
+  "en": "Mollydooker Giglpot",
+  "ko": "몰리두커 기글팟",
+  "confidence": "high"
+ },
+ "seven:138791": {
+  "key": "몰리두커블루아이드보이",
+  "en": "Mollydooker Blue Eyed Boy",
+  "ko": "몰리두커 블루 아이드 보이",
+  "confidence": "high"
+ },
+ "seven:125809": {
+  "key": null,
+  "en": "Mollydooker Carnival of Love",
+  "ko": "몰리두커 카니발 오브 러브",
+  "confidence": "high"
+ },
+ "seven:191642": {
+  "key": "배비치블랙라벨말보로소비뇽블랑",
+  "en": "Babich Black Label Marlborough Sauvignon Blanc",
+  "ko": "배비치 블랙 말보로 소비뇽 블랑",
+  "confidence": "high"
+ },
+ "seven:134996": {
+  "key": null,
+  "en": "Makiki Riesling",
+  "ko": "마키키 리슬링",
+  "confidence": "low"
+ },
+ "seven:192655": {
+  "key": null,
+  "en": "Devaux Millésimé",
+  "ko": "드보 밀레짐 빈티지",
+  "confidence": "medium"
+ },
+ "seven:116938": {
+  "key": null,
+  "en": "Henri Giraud Hommage au Pinot Noir",
+  "ko": "앙리 지로 오마주 피노 누아",
+  "confidence": "high"
+ },
+ "seven:126394": {
+  "key": null,
+  "en": "Piper-Heidsieck Vintage",
+  "ko": "파이퍼 하이직 빈티지",
+  "confidence": "high"
+ },
+ "seven:126375": {
+  "key": null,
+  "en": "Henri Giraud Blanc de Craie",
+  "ko": "앙리 지로 블랑 드 크레",
+  "confidence": "high"
+ },
+ "seven:192648": {
+  "key": null,
+  "en": "Piper-Heidsieck Rare",
+  "ko": "파이퍼 하이직 레어",
+  "confidence": "high"
+ },
+ "seven:125810": {
+  "key": null,
+  "en": "Mollydooker Velvet Glove",
+  "ko": "몰리두커 벨벳 글로브",
+  "confidence": "high"
+ },
+ "seven:109604": {
+  "key": null,
+  "en": "Broadside Cabernet Sauvignon",
+  "ko": "콜미레이터 브로드사이드 까베르네 소비뇽",
+  "confidence": "medium"
+ },
+ "seven:106941": {
+  "key": null,
+  "en": "Mollydooker Enchanted Path",
+  "ko": "몰리두커 인첸티드 패스",
+  "confidence": "high"
+ },
+ "seven:126885": {
+  "key": null,
+  "en": "Broadside Central Coast Chardonnay",
+  "ko": "콜미레이터 브로드사이드 센트럴 코스트 샤도네이",
+  "confidence": "medium"
+ },
+ "seven:191932": {
+  "key": "신퀀타꼴레지오네",
+  "en": "San Marzano Collezione Cinquanta",
+  "ko": "신퀀타 꼴레지오네",
+  "confidence": "medium"
+ },
+ "seven:192595": {
+  "key": null,
+  "en": "Piper-Heidsieck Vintage",
+  "ko": "파이퍼 하이직 빈티지",
+  "confidence": "high"
+ },
+ "seven:107201": {
+  "key": null,
+  "en": "André Clouet Un Jour de 1911",
+  "ko": "앙드레 끌루에 엉 쥬르 드 1911",
+  "confidence": "high"
+ },
+ "seven:134604": {
+  "key": "안티노리끼안티클라시코레세르바",
+  "en": "Marchese Antinori Chianti Classico Riserva",
+  "ko": "마르케제 안티노리 끼안티 클라시코 리제르바",
+  "confidence": "medium"
+ },
+ "seven:125808": {
+  "key": null,
+  "en": "Château Montelena Standing Journey Napa Chardonnay",
+  "ko": "몬텔레나 스탠딩 저니 나파 샤도네이",
+  "confidence": "low"
+ },
+ "seven:134135": {
+  "key": "프레스코발디카스텔지오콘도브루넬로디몬탈치노",
+  "en": "Frescobaldi Castelgiocondo Brunello di Montalcino",
+  "ko": "프레스코발디 카스텔지오콘도 브루넬로 디 몬탈치노",
+  "confidence": "high"
+ },
+ "seven:128503": {
+  "key": null,
+  "en": "Plumm Pinot Noir",
+  "ko": "플럼 피노 누아",
+  "confidence": "low"
+ },
+ "seven:192621": {
+  "key": "알렉스감발부르고뉴샤도네이",
+  "en": "Alex Gambal Bourgogne Chardonnay",
+  "ko": "알렉스 감발 부르고뉴 샤도네이",
+  "confidence": "high"
+ },
+ "seven:192620": {
+  "key": null,
+  "en": "Alex Gambal Bourgogne Pinot Noir",
+  "ko": "알렉스 감발 부르고뉴 피노 누아",
+  "confidence": "high"
+ },
+ "seven:123942": {
+  "key": "산타리타트리플c",
+  "en": "Santa Rita Triple C",
+  "ko": "산타리타 트리플 C 블랙 에디션",
+  "confidence": "medium"
+ },
+ "seven:108357": {
+  "key": null,
+  "en": "Villa Antinori Chianti Classico Riserva",
+  "ko": "빌라 안티노리 끼안티 클라시코",
+  "confidence": "medium"
+ },
+ "seven:192623": {
+  "key": "로베르드노정푸이퓌세라크로와",
+  "en": "Robert Denogent Pouilly-Fuissé La Croix",
+  "ko": "로베르 드노정 뿌이 퓌세",
+  "confidence": "low"
+ },
+ "seven:123420": {
+  "key": null,
+  "en": "Olivier Leflaive Rully Les Sétilles",
+  "ko": "올리비에 르플레브 레 세띠",
+  "confidence": "medium"
+ },
+ "seven:123424": {
+  "key": null,
+  "en": "Aurélien Verdet Nuits-Saint-Georges",
+  "ko": "오렐리앙 베르데 뉘 생 조르주",
+  "confidence": "high"
+ },
+ "seven:106073": {
+  "key": null,
+  "en": "Devaux Hommage Blanc de Noirs",
+  "ko": "드보 오마주 블랑 드 누아",
+  "confidence": "medium"
+ },
+ "seven:134607": {
+  "key": "크래기레인지테무나소비뇽블랑",
+  "en": "Craggy Range Te Muna Sauvignon Blanc",
+  "ko": "크래기 레인지 테 무나 소비뇽 블랑",
+  "confidence": "high"
+ },
+ "seven:106074": {
+  "key": "투핸즈헬프리즈오버샤도네이",
+  "en": "Two Hands Hell Freezes Over Chardonnay",
+  "ko": "투핸즈 헬 프리즈 오버 샤도네이",
+  "confidence": "high"
+ },
+ "seven:129753": {
+  "key": "앙드레끌루에실버브뤼",
+  "en": "André Clouet Silver Brut",
+  "ko": "앙드레 끌루에 실버 브뤼",
+  "confidence": "high"
+ },
+ "seven:109710": {
+  "key": null,
+  "en": "Jiheo Balance Rapaura Reserve Sauvignon Blanc Edition",
+  "ko": "지허 발란스 라파우라 리저브 소비뇽 블랑 에디션",
+  "confidence": "low"
+ },
+ "seven:192091": {
+  "key": null,
+  "en": "Macho Girl Tinta Fina",
+  "ko": "마초걸 틴타 피나",
+  "confidence": "low"
+ },
+ "seven:192669": {
+  "key": "1865셀렉티드빈야드까베르네소비뇽에디션말띠뱀띠",
+  "en": "Viña San Pedro 1865 Selected Vineyards Cabernet Sauvignon",
+  "ko": "1865 빵빵이 에디션 까베르네 소비뇽",
+  "confidence": "medium"
+ },
+ "seven:109709": {
+  "key": null,
+  "en": "Planeta Cometa",
+  "ko": "플라네타 코메타",
+  "confidence": "high"
+ },
+ "seven:128531": {
+  "key": null,
+  "en": "Marquis de Calon Ségur",
+  "ko": "마르퀴스 드 깔롱 세귀르",
+  "confidence": "high"
+ },
+ "seven:128523": {
+  "key": null,
+  "en": "Yellow Code Shiraz",
+  "ko": "옐로우 코드 쉬라즈",
+  "confidence": "medium"
+ },
+ "seven:129515": {
+  "key": null,
+  "en": "Yellow Code Sauvignon Blanc",
+  "ko": "옐로우 코드 소비뇽 블랑",
+  "confidence": "medium"
+ },
+ "seven:192659": {
+  "key": null,
+  "en": "Taittinger Nocturne",
+  "ko": "떼땅져 녹턴 시티 라이트",
+  "confidence": "medium"
+ },
+ "seven:129184": {
+  "key": null,
+  "en": "La Spinetta Biancospino Moscato d'Asti",
+  "ko": "라 스피네따 비앙코스피노 모스카토 다스티",
+  "confidence": "high"
+ },
+ "seven:135560": {
+  "key": "샤또랭쉬바쥐",
+  "en": "Château Lynch-Bages",
+  "ko": "샤또 랭쉬 바쥐",
+  "confidence": "high"
+ },
+ "seven:125476": {
+  "key": null,
+  "en": "Château Cantenac Brown",
+  "ko": "샤또 깡뜨냑 브라운",
+  "confidence": "high"
+ },
+ "seven:135977": {
+  "key": null,
+  "en": "La Spinetta Bricco Quaglia Moscato d'Asti",
+  "ko": "라 스피네따 브리꼬 꽐리아 모스카토 다스티",
+  "confidence": "high"
+ },
+ "seven:135979": {
+  "key": null,
+  "en": "Montes Folly",
+  "ko": "몬테스 폴리",
+  "confidence": "high"
+ },
+ "seven:105741": {
+  "key": null,
+  "en": "Louis Roederer Cristal",
+  "ko": "루이 로드레 크리스탈",
+  "confidence": "high"
+ },
+ "seven:116504": {
+  "key": null,
+  "en": "Devaux Stenopé",
+  "ko": "드보 스테노페",
+  "confidence": "high"
+ },
+ "seven:109106": {
+  "key": null,
+  "en": "Château Grand Bateau Rouge",
+  "ko": "샤또 그랑 바또 루즈",
+  "confidence": "medium"
+ },
+ "seven:126884": {
+  "key": null,
+  "en": "Spring Seed Viola Shiraz",
+  "ko": "콜미레이터 스프링 시드 비올라 쉬라즈",
+  "confidence": "low"
+ },
+ "seven:136479": {
+  "key": null,
+  "en": "Pommery White",
+  "ko": "뽀므리 화이트",
+  "confidence": "low"
+ },
+ "seven:126382": {
+  "key": null,
+  "en": "Pommery Black",
+  "ko": "뽀므리 블랙",
+  "confidence": "low"
+ },
+ "seven:136478": {
+  "key": "파이퍼하이직브룻",
+  "en": "Piper-Heidsieck Cuvée Brut",
+  "ko": "파이퍼 하이직 브뤼 레드 에디션",
+  "confidence": "medium"
+ },
+ "seven:129759": {
+  "key": null,
+  "en": "Perrier-Jouët Blanc de Blancs",
+  "ko": "페리에 주에 블랑 드 블랑",
+  "confidence": "high"
+ },
+ "seven:136557": {
+  "key": null,
+  "en": "Deutz Brut Classic 375ml",
+  "ko": "도츠 브뤼 클래식 375ml",
+  "confidence": "high"
+ },
+ "seven:136480": {
+  "key": null,
+  "en": "Deutz Extra Brut",
+  "ko": "도츠 엑스트라 브뤼",
+  "confidence": "medium"
+ },
+ "seven:136477": {
+  "key": null,
+  "en": "Pol Roger Brut Réserve",
+  "ko": "폴로져 브뤼 리저브 (리델 잔 패키지)",
+  "confidence": "high"
+ },
+ "seven:136474": {
+  "key": null,
+  "en": "Charles Heidsieck Brut Réserve",
+  "ko": "찰스 하이직 브뤼 리저브",
+  "confidence": "high"
+ },
+ "seven:136476": {
+  "key": null,
+  "en": "Charles Heidsieck Rosé Réserve",
+  "ko": "찰스 하이직 로제 리저브",
+  "confidence": "high"
+ },
+ "seven:124785": {
+  "key": null,
+  "en": "Mud House Rapaura Sauvignon Blanc",
+  "ko": "머드 하우스 라파우라 소비뇽 블랑",
+  "confidence": "low"
+ },
+ "seven:136971": {
+  "key": "마스라플라나",
+  "en": "Torres Mas La Plana",
+  "ko": "토레스 마스 라 플라나",
+  "confidence": "high"
+ },
+ "seven:105746": {
+  "key": "샤또딸보",
+  "en": "Château Talbot",
+  "ko": "샤또 딸보",
+  "confidence": "high"
+ },
+ "seven:192150": {
+  "key": null,
+  "en": "Mumm Cordon Rouge",
+  "ko": "멈 그랑 꼬르동",
+  "confidence": "high"
+ },
+ "seven:109105": {
+  "key": "로카데세냐",
+  "en": "Rocas de Seña",
+  "ko": "로카스 데 세냐",
+  "confidence": "high"
+ },
+ "seven:129746": {
+  "key": null,
+  "en": "Piper-Heidsieck Rare",
+  "ko": "파이퍼 하이직 레어 퀸 에디션",
+  "confidence": "medium"
+ },
+ "seven:129752": {
+  "key": null,
+  "en": "Henri Giraud Fût de Chêne MV",
+  "ko": "앙리 지로 퓌 드 센 MV",
+  "confidence": "high"
+ },
+ "seven:191694": {
+  "key": null,
+  "en": "Duckhorn Decoy Merlot",
+  "ko": "덕혼 디코이 멀롯",
+  "confidence": "high"
+ },
+ "seven:191693": {
+  "key": null,
+  "en": "Duckhorn Decoy Cabernet Sauvignon",
+  "ko": "덕혼 디코이 까베르네 소비뇽",
+  "confidence": "high"
+ },
+ "seven:138418": {
+  "key": "지아코모보르고뇨노네임네비올로랑게",
+  "en": "Giacomo Borgogno No Name Langhe Nebbiolo",
+  "ko": "지아코모 보르고뇨 노 네임",
+  "confidence": "high"
+ },
+ "seven:128502": {
+  "key": null,
+  "en": "Plumm Chardonnay",
+  "ko": "플럼 샤도네이",
+  "confidence": "low"
+ },
+ "seven:135976": {
+  "key": null,
+  "en": "Plumm Savagnin",
+  "ko": "플럼 사바냥",
+  "confidence": "low"
+ },
+ "seven:129675": {
+  "key": null,
+  "en": "Mini Book Cabernet Sauvignon",
+  "ko": "미니북 까베르네 소비뇽",
+  "confidence": "medium"
+ },
+ "seven:129674": {
+  "key": "텍스트북나파카버넷소비뇽",
+  "en": "Textbook Napa Cabernet Sauvignon",
+  "ko": "텍스트북 나파 까베르네 소비뇽 에디션",
+  "confidence": "medium"
+ },
+ "seven:192578": {
+  "key": "보히가스까바브뤼",
+  "en": "Bohigas Cava Brut",
+  "ko": "보히가스 앙리 마티스 에디션",
+  "confidence": "low"
+ },
+ "seven:191778": {
+  "key": "이스까이말벡까베르네프랑",
+  "en": "Trapiche Iscay Malbec-Cabernet Franc",
+  "ko": "이스까이 말벡 까베르네 프랑",
+  "confidence": "high"
+ },
+ "seven:191682": {
+  "key": null,
+  "en": "Black Magic Shiraz",
+  "ko": "블랙 매직 쉬라즈",
+  "confidence": "medium"
+ },
+ "seven:123421": {
+  "key": null,
+  "en": "Olivier Leflaive Bourgogne Blanc Cuvée Margot",
+  "ko": "올리비에 르플레브 뀌베 마고",
+  "confidence": "medium"
+ },
+ "seven:192656": {
+  "key": "니콜라스뿌이야트그랑리저브",
+  "en": "Nicolas Feuillatte Grande Réserve Brut",
+  "ko": "니콜라 뿌이야트 그랑 리저브",
+  "confidence": "high"
+ },
+ "seven:107203": {
+  "key": null,
+  "en": "Joseph Perrier Cuvée Royale Brut",
+  "ko": "조셉 페리에 뀌베 로얄 브뤼",
+  "confidence": "high"
+ },
+ "seven:106071": {
+  "key": null,
+  "en": "Devaux Hommage Original Brut",
+  "ko": "드보 오마주 오리지널 브뤼",
+  "confidence": "medium"
+ },
+ "seven:191837": {
+  "key": "데드암쉬라즈750ml",
+  "en": "d'Arenberg The Dead Arm Shiraz",
+  "ko": "다렌버그 데드 암 쉬라즈",
+  "confidence": "high"
+ },
+ "seven:191261": {
+  "key": null,
+  "en": "Viña San Pedro 1865 Selected Vineyards Sauvignon Blanc",
+  "ko": "1865 소비뇽 블랑",
+  "confidence": "medium"
+ },
+ "seven:133203": {
+  "key": null,
+  "en": "Domaine Thomas Théo Dancer Bourgogne Roc Breïa Chardonnay",
+  "ko": "테오 당세 록 브레이아 샤도네이",
+  "confidence": "medium"
+ },
+ "seven:192673": {
+  "key": "로버트몬다비까베르네소비뇽나파밸리",
+  "en": "Robert Mondavi Napa Valley Cabernet Sauvignon",
+  "ko": "로버트 몬다비 나파 까베르네 소비뇽",
+  "confidence": "high"
+ },
+ "seven:129626": {
+  "key": null,
+  "en": "Yosemite Road Chardonnay",
+  "ko": "요세미티 로드 샤도네이",
+  "confidence": "medium"
+ },
+ "seven:106057": {
+  "key": null,
+  "en": "Olivier Leflaive Montagny 1er Cru",
+  "ko": "올리비에 르플레브 몽따니 프리미에 크뤼",
+  "confidence": "high"
+ },
+ "seven:192592": {
+  "key": null,
+  "en": "Mollydooker Miss Molly",
+  "ko": "몰리두커 미스 몰리",
+  "confidence": "high"
+ },
+ "seven:192658": {
+  "key": null,
+  "en": "Taittinger Les Folies de la Marquetterie",
+  "ko": "떼땅져 레 폴리 드 라 마르께뜨리",
+  "confidence": "high"
+ },
+ "seven:192089": {
+  "key": null,
+  "en": "Nicolas Feuillatte Brut",
+  "ko": "니콜라 뿌이야트 브뤼",
+  "confidence": "low"
+ },
+ "seven:192146": {
+  "key": null,
+  "en": "Jinro Red Wine",
+  "ko": "진로 레드 와인",
+  "confidence": "high"
+ },
+ "seven:106072": {
+  "key": null,
+  "en": "Devaux Hommage Blanc de Blancs",
+  "ko": "드보 오마주 블랑 드 블랑",
+  "confidence": "medium"
+ },
+ "seven:192674": {
+  "key": null,
+  "en": "Viu Manent Single Vineyard Malbec",
+  "ko": "비우 마넨트 싱글 빈야드 말벡",
+  "confidence": "high"
+ },
+ "seven:124779": {
+  "key": null,
+  "en": "Devaux Cuvée D Blanc de Blancs",
+  "ko": "드보 뀌베 D 블랑 드 블랑",
+  "confidence": "medium"
+ },
+ "seven:108365": {
+  "key": null,
+  "en": "Podere Giodo La Quinta",
+  "ko": "지오도 라 퀸타",
+  "confidence": "medium"
+ },
+ "seven:106960": {
+  "key": null,
+  "en": "Matt Wenk Langhorne Creek Shiraz",
+  "ko": "맷 웽크 랑혼 크릭 쉬라즈",
+  "confidence": "low"
+ },
+ "gs25:8801022919927": {
+  "key": null,
+  "en": "Beaujolais Villages Nouveau",
+  "ko": "보졸레 빌라쥬 누보",
+  "confidence": "low"
+ },
+ "gs25:4400000000004": {
+  "key": null,
+  "en": "Mosel Christmas Riesling 500ml",
+  "ko": "모젤 크리스마스 리슬링 500ml",
+  "confidence": "high"
+ },
+ "gs25:4400000000011": {
+  "key": null,
+  "en": "Mosel Christmas Rosé 500ml",
+  "ko": "모젤 크리스마스 로제 500ml",
+  "confidence": "high"
+ },
+ "gs25:8809550201804": {
+  "key": null,
+  "en": "Mosel Christmas Red 500ml",
+  "ko": "모젤 크리스마스 레드 500ml",
+  "confidence": "high"
+ },
+ "gs25:8809550203211": {
+  "key": null,
+  "en": "Mosel Christmas Riesling 500ml",
+  "ko": "모젤 크리스마스 리슬링 500ml (카카오)",
+  "confidence": "high"
+ },
+ "gs25:8809550203228": {
+  "key": null,
+  "en": "Mosel Christmas Rosé 500ml",
+  "ko": "모젤 크리스마스 로제 500ml (카카오)",
+  "confidence": "high"
+ },
+ "gs25:3760234230020": {
+  "key": null,
+  "en": "Domaine du Grand Crès Cuvée Majeure",
+  "ko": "도멘 뒤 그랑 크레 뀌베 마저",
+  "confidence": "high"
+ },
+ "gs25:8802340332436": {
+  "key": null,
+  "en": "Joseph Drouhin Pouilly-Vinzelles",
+  "ko": "조셉 드루앙 뿌이 방젤",
+  "confidence": "high"
+ },
+ "gs25:8802196030364": {
+  "key": null,
+  "en": "Château Reysson",
+  "ko": "샤또 헤쏭 오메독 크뤼 부르주아",
+  "confidence": "high"
+ },
+ "gs25:3760011030003": {
+  "key": null,
+  "en": "Château Laville Bordeaux",
+  "ko": "샤또 라빌 보르도",
+  "confidence": "medium"
+ },
+ "gs25:8807225060268": {
+  "key": null,
+  "en": "Garden of Masseria Red",
+  "ko": "가든 오브 마세리아 레드",
+  "confidence": "low"
+ },
+ "gs25:8807225060251": {
+  "key": null,
+  "en": "Sogno di Mare White",
+  "ko": "소뇨 디 마레 화이트",
+  "confidence": "low"
+ },
+ "gs25:8807225060244": {
+  "key": null,
+  "en": "Taranto Premium",
+  "ko": "타란토 프리미엄",
+  "confidence": "low"
+ },
+ "gs25:8807225060275": {
+  "key": null,
+  "en": "Pizzica Sparkling",
+  "ko": "피치카 스파클링",
+  "confidence": "low"
+ },
+ "gs25:8809759930543": {
+  "key": null,
+  "en": "Golden Blanc Rosé",
+  "ko": "골든블랑 로제",
+  "confidence": "high"
+ },
+ "gs25:8809922150235": {
+  "key": null,
+  "en": "Canard-Duchêne Luminous Brut",
+  "ko": "까나 뒤센 루미너스 브뤼",
+  "confidence": "high"
+ },
+ "gs25:8809965004335": {
+  "key": "샤또레오빌라스꺄스",
+  "en": "Château Léoville Las Cases",
+  "ko": "샤또 레오빌 라스 까스",
+  "confidence": "high"
+ },
+ "gs25:7804314910016": {
+  "key": null,
+  "en": "Viu Manent Single Vineyard Cabernet Sauvignon",
+  "ko": "비우 마넨트 싱글 빈야드 까베르네 소비뇽",
+  "confidence": "high"
+ },
+ "gs25:8809899166260": {
+  "key": "레포르드라뚜르",
+  "en": "Les Forts de Latour",
+  "ko": "레 포르 드 라뚜르",
+  "confidence": "high"
+ },
+ "gs25:5603016001617": {
+  "key": null,
+  "en": "Pegões Moscatel de Setúbal",
+  "ko": "페고스 모스카텔 드 세뚜발",
+  "confidence": "high"
+ },
+ "gs25:3113934004147": {
+  "key": null,
+  "en": "Canard-Duchêne Brut",
+  "ko": "까나 뒤센 브뤼",
+  "confidence": "high"
+ },
+ "gs25:8809495036585": {
+  "key": null,
+  "en": "Duckhorn Decoy Red Blend",
+  "ko": "덕혼 디코이 레드 블렌드",
+  "confidence": "high"
+ },
+ "gs25:7804320985640": {
+  "key": null,
+  "en": "Concha y Toro Amelia Chardonnay",
+  "ko": "아멜리아 샤르도네",
+  "confidence": "high"
+ },
+ "gs25:9311832437003": {
+  "key": null,
+  "en": "d'Arenberg The Laughing Magpie",
+  "ko": "다렌버그 래핑 맥파이",
+  "confidence": "high"
+ },
+ "gs25:7790240099454": {
+  "key": "트라피체비져너리싱글빈야드말벡",
+  "en": "Trapiche Visionary Single Vineyard Malbec",
+  "ko": "트라피체 비저너리 말벡",
+  "confidence": "medium"
+ },
+ "gs25:8809550202054": {
+  "key": null,
+  "en": "Moro 8 Lambrusco",
+  "ko": "모로 8 람부르스코",
+  "confidence": "medium"
+ },
+ "gs25:8802340330999": {
+  "key": null,
+  "en": "Beaujolais Villages Nouveau",
+  "ko": "보졸레 빌라쥬 누보",
+  "confidence": "medium"
+ },
+ "gs25:8809965005615": {
+  "key": null,
+  "en": "Montes Alpha Black Cabernet Sauvignon",
+  "ko": "몬테스 알파 블랙 까베르네 소비뇽 (잔 패키지)",
+  "confidence": "low"
+ },
+ "gs25:4022025232002": {
+  "key": null,
+  "en": "Blue Nun Rosé 100th Anniversary",
+  "ko": "블루넌 핑크 100주년",
+  "confidence": "medium"
+ },
+ "gs25:850005509103": {
+  "key": null,
+  "en": "Clay Shannon Pistol Grip Cabernet Sauvignon",
+  "ko": "클레이 섀넌 피스톨 그립 까베르네 소비뇽",
+  "confidence": "medium"
+ },
+ "gs25:9327967004300": {
+  "key": null,
+  "en": "M. Chapoutier Shay Flat Shiraz",
+  "ko": "엠 샤푸티에 셰이 플랫 쉬라즈",
+  "confidence": "medium"
+ },
+ "gs25:7804320365039": {
+  "key": null,
+  "en": "Concha y Toro Marqués de Casa Concha",
+  "ko": "마르께스 데 까사 콘차",
+  "confidence": "low"
+ },
+ "gs25:8809200823424": {
+  "key": null,
+  "en": "Santero Pinot Chardonnay",
+  "ko": "산테로 피노 샤도네이",
+  "confidence": "high"
+ },
+ "gs25:8802340325414": {
+  "key": null,
+  "en": "Beaujolais Villages Nouveau",
+  "ko": "보졸레 빌라쥬 누보",
+  "confidence": "medium"
+ },
+ "gs25:4010307105175": {
+  "key": null,
+  "en": "SMW Berlin Riesling",
+  "ko": "SMW 베를린 리슬링",
+  "confidence": "medium"
+ },
+ "gs25:7798108832748": {
+  "key": null,
+  "en": "Pyros Block No. 4 Malbec",
+  "ko": "파이로스 블록 넘버 포",
+  "confidence": "high"
+ },
+ "gs25:8806142727698": {
+  "key": "샤또꼬데스뚜르넬",
+  "en": "Château Cos d'Estournel",
+  "ko": "샤또 꼬스 데스뚜르넬",
+  "confidence": "high"
+ },
+ "gs25:8807225871284": {
+  "key": "1865헤리티지블렌드",
+  "en": "Viña San Pedro 1865 Heritage Blend",
+  "ko": "1865 헤리티지 세트 (골프백)",
+  "confidence": "low"
+ },
+ "gs25:8809454165684": {
+  "key": null,
+  "en": "Intrinsic Cabernet Sauvignon",
+  "ko": "인트린직 까베르네 소비뇽",
+  "confidence": "high"
+ },
+ "gs25:8809965004496": {
+  "key": "샤또라스꽁브",
+  "en": "Château Lascombes",
+  "ko": "샤또 라스꽁브",
+  "confidence": "high"
+ },
+ "gs25:9327243000101": {
+  "key": null,
+  "en": "Thorn-Clarke Shotfire Quartage",
+  "ko": "쏜 클락 샷파이어 쿼티지",
+  "confidence": "high"
+ },
+ "gs25:7804653740114": {
+  "key": null,
+  "en": "Husone Gran Reserva Red",
+  "ko": "후소네 그란 레세르바 레드",
+  "confidence": "low"
+ },
+ "gs25:8807225045555": {
+  "key": null,
+  "en": "Sassetti Livio Pertimali Brunello di Montalcino",
+  "ko": "사세티 BDM",
+  "confidence": "medium"
+ },
+ "gs25:8809879303630": {
+  "key": null,
+  "en": "Stag's Leap Wine Cellars CASK 23",
+  "ko": "스택스 립 와인 셀라 CASK 23",
+  "confidence": "high"
+ },
+ "gs25:8007555000907": {
+  "key": null,
+  "en": "La Poderina Brunello di Montalcino",
+  "ko": "라 포데리나 BDM",
+  "confidence": "high"
+ },
+ "gs25:857680001014": {
+  "key": null,
+  "en": "Shannon Ridge Cabernet Sauvignon",
+  "ko": "섀넌 릿지 까베르네 소비뇽",
+  "confidence": "high"
+ },
+ "gs25:857680001038": {
+  "key": null,
+  "en": "Shannon Ridge Zinfandel",
+  "ko": "섀넌 릿지 진판델",
+  "confidence": "high"
+ },
+ "gs25:030427547512": {
+  "key": null,
+  "en": "Crū Pinot Noir",
+  "ko": "크루 피노 누아",
+  "confidence": "medium"
+ },
+ "gs25:088586000188": {
+  "key": null,
+  "en": "Domaine Ste. Michelle Rosé",
+  "ko": "도멘 생 미셸 로제",
+  "confidence": "high"
+ },
+ "gs25:4003310011625": {
+  "key": null,
+  "en": "Henkell Trocken",
+  "ko": "헨켈 트로켄",
+  "confidence": "high"
+ },
+ "gs25:8809795472496": {
+  "key": null,
+  "en": "Besserat de Bellefon Blanc de Noirs",
+  "ko": "베세라 벨퐁 블랑 드 누아",
+  "confidence": "high"
+ },
+ "gs25:8806142764105": {
+  "key": null,
+  "en": "Errázuriz Kai",
+  "ko": "에라주리즈 카이",
+  "confidence": "high"
+ },
+ "gs25:8802340326800": {
+  "key": null,
+  "en": "Pret-à-Boire Rosé",
+  "ko": "쁘레따부아 로제",
+  "confidence": "low"
+ },
+ "gs25:703510611611": {
+  "key": null,
+  "en": "Precision Napa Valley Cabernet Sauvignon",
+  "ko": "프리시젼 나파 밸리 까베르네 소비뇽",
+  "confidence": "medium"
+ },
+ "gs25:8802196010540": {
+  "key": null,
+  "en": "Petit Figeac",
+  "ko": "쁘띠 피작",
+  "confidence": "high"
+ },
+ "gs25:8436037401022": {
+  "key": null,
+  "en": "Bodega Lanzaga",
+  "ko": "보데가 란자가",
+  "confidence": "medium"
+ },
+ "gs25:088586009921": {
+  "key": null,
+  "en": "Convert Red Blend",
+  "ko": "컨버트 레드 블렌드",
+  "confidence": "low"
+ },
+ "gs25:088586006944": {
+  "key": null,
+  "en": "Tenet The Pundit Syrah",
+  "ko": "푼디트 쉬라",
+  "confidence": "medium"
+ },
+ "gs25:9310297009459": {
+  "key": null,
+  "en": "Penfolds Max's Shiraz",
+  "ko": "펜폴즈 맥스 쉬라즈",
+  "confidence": "high"
+ },
+ "gs25:3263285153374": {
+  "key": null,
+  "en": "Porto Valdouro 10 Year Old Tawny",
+  "ko": "포르투 발도우로 10년 숙성",
+  "confidence": "medium"
+ },
+ "gs25:8002062000068": {
+  "key": null,
+  "en": "Masi Campofiorin",
+  "ko": "마시 깜포피오린 세트",
+  "confidence": "high"
+ },
+ "gs25:8032853729113": {
+  "key": null,
+  "en": "Umani Ronchi Jorio Montepulciano d'Abruzzo",
+  "ko": "요리오",
+  "confidence": "medium"
+ },
+ "gs25:4022025231005": {
+  "key": null,
+  "en": "Blue Nun 100th Anniversary",
+  "ko": "블루넌 화이트 100주년",
+  "confidence": "medium"
+ },
+ "gs25:850147006232": {
+  "key": null,
+  "en": "Amici Olema Rosé",
+  "ko": "아미치 올레마 로제",
+  "confidence": "medium"
+ },
+ "gs25:7790240023596": {
+  "key": "이스까이말벡까베르네프랑",
+  "en": "Trapiche Iscay Malbec-Cabernet Franc",
+  "ko": "이스까이 말벡",
+  "confidence": "medium"
+ },
+ "gs25:082242294935": {
+  "key": null,
+  "en": "Delicato Zinfandel",
+  "ko": "델리카토 진판델",
+  "confidence": "high"
+ },
+ "gs25:081584013105": {
+  "key": null,
+  "en": "Kendall-Jackson Vintner's Reserve Chardonnay",
+  "ko": "켄달 잭슨 샤도네이",
+  "confidence": "high"
+ },
+ "gs25:819451003900": {
+  "key": null,
+  "en": "Volver Single Vineyard Tempranillo",
+  "ko": "볼베르 싱글 빈야드",
+  "confidence": "high"
+ }
+}
