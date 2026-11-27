@@ -219,12 +219,13 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .ext-btn:active { transform: translateY(1px) scale(.985); transition-duration: var(--t-press); }
 
 /* 판매처 · 달 */
-:root { --s-emart: var(--accent); --s-gs25: #1f6fb2; --s-seven: #2e7d4f; }
+:root { --s-emart: var(--accent); --s-gs25: #1f6fb2; --s-seven: #2e7d4f; --s-terroir: #8a2f4a; }
 .stag { display: inline-flex; align-items: center; height: 24px; padding: 0 6px; font-size: 13px; font-weight: 600; color: #fff; background: var(--s-emart); }
 .stag.s-gs25 { background: var(--s-gs25); }
 .stag.s-seven { background: var(--s-seven); }
+.stag.s-terroir { background: var(--s-terroir); }
 .item.past .name, .item.past .prices { color: var(--ink-2); }
-.ln.s-emart { color: var(--s-emart); } .ln.s-gs25 { color: var(--s-gs25); } .ln.s-seven { color: var(--s-seven); }
+.ln.s-emart { color: var(--s-emart); } .ln.s-gs25 { color: var(--s-gs25); } .ln.s-seven { color: var(--s-seven); } .ln.s-terroir { color: var(--s-terroir); }
 .flow-chart .ln text { fill: currentColor; }
 .legend { display: flex; gap: 16px; margin: 4px 0 0; font-size: 13px; color: var(--ink-2); }
 .legend span { display: inline-flex; align-items: center; gap: 6px; }

@@ -3,7 +3,7 @@
   // 데이터: data/<행사>.js (행사별 상품), data/wines.js (같은 와인 묶음), events.js (판매처·행사 목록)
   const STORES = window.WINE_STORES, EVENTS = window.WINE_EVENTS;
   const load = (src) => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.append(s); });
-  Promise.all([...EVENTS.map((e) => load(`data/${e.id}.js?v=13`)), load('data/wines.js?v=13')])
+  Promise.all([...EVENTS.map((e) => load(`data/${e.id}.js?v=14`)), load('data/wines.js?v=14')])
     .then(() => main(window.WINE_INDEX, window.WINE_DB));
 
   function main(WINES, DB) {

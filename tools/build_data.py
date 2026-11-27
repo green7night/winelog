@@ -190,6 +190,32 @@ for store, month in CVS:
     print(ev, len(items), 'items', f'(연결 안 됨 {missing})' if missing else '')
 json.dump(dict(sorted(aliases.items())), open(T + '/aliases.json', 'w'), ensure_ascii=False, indent=1)
 
+# 와인숍 행사 페이지: tools/shops/<판매처>_<월>.json 에 단품만 손으로 옮겨 적음
+# sections: {코너: [[상품명(빈티지 포함), 가격, 종류, (국가)], ...]}. 기존 와인과 이름이 다르면 wine_merge.json 으로 연결
+SHOPS = [('terroir', '2611')]
+SEC_COUNTRY = {'이탈리아·스페인': '이탈리아', '미국·호주': '미국'}
+for store, month in SHOPS:
+    ev = f'{store}-{month}'
+    src = json.load(open(f'{T}/shops/{store}_{month}.json'))
+    secs, items = {}, []
+    for sec, rows in src['sections'].items():
+        sid = secs.setdefault(sec, f's{len(secs)}')
+        for r in rows:
+            name, price, typ = r[:3]
+            k = norm(name); k = merge.get(k, k)
+            c = cls_key.get(k) or {'country': r[3] if len(r) > 3 else SEC_COUNTRY.get(sec, '프랑스'), 'type': typ}
+            items.append({'id': f'w{len(items)}', 'n': name, 's': sid, 'p': price, 'c': 0, 'q': {}, 'e': '',
+                          'co': c['country'], 't': c['type'], 'r': c.get('region', ''), 'g': c.get('grape', ''), 'k': wid(k)})
+            cls_key.setdefault(k, c)
+    data = {'sections': [{'id': v, 'label': l, 'cardLabel': '할인가'} for l, v in secs.items()], 'stores': {}, 'items': items, 'source': src.get('source', '')}
+    open(f'{ROOT}/data/{ev}.js', 'w').write(f"(window.WINE_DB = window.WINE_DB || {{}})['{ev}'] = " + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
+    label = {v: l for l, v in secs.items()}
+    for w in items:
+        x = wines.setdefault(w['k'], {'n': display(w['n']), 'co': w['co'], 't': w['t'], 'r': w['r'], 'g': w['g'], 'h': []})
+        for v in vintages(w['n']) or ['']:
+            x['h'].append([ev, w['id'], w['n'], label[w['s']], w['p'], w['c'], w['e'], v])
+    print(ev, len(items), 'items')
+
 open(f'{ROOT}/data/wines.js', 'w').write('window.WINE_INDEX = ' + json.dumps(wines, ensure_ascii=False, separators=(',', ':')) + ';\n')
 evs = collections.Counter(len({h[0] for h in x['h']}) for x in wines.values())
 print(len(wines), 'wines;', 'by number of events:', dict(evs))
