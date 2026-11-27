@@ -60,8 +60,9 @@ SPELL = [('샤토', '샤또'), ('쇼비뇽', '소비뇽'), ('카베르네', '까
 def norm(name):
     """빈티지·평점·괄호·띄어쓰기·표기 차이를 지운 와인 이름"""
     s = re.sub(r'\((?:R\.?P|R,P|W\.?S|J\.?S|[\'’]?\d|※)[^)]*\)', '', name)  # (R.P 98), (19빈 R.P 91)
-    s = re.sub(r'(?<![\d.])(?:19|20)\d{2}(?:\s*/\s*\d{2,4})*(?:빈)?|(?<![\d.])\d{2}(?:\s*/\s*\d{2})+(?:빈)?', '', s)
-    s = re.sub(r'(?<=\s)\d{2}$', '', s.strip())  # 끝에 붙은 '21'
+    s = re.sub(r'(?<![\d.])(?:19|20)\d{2}(?:\s*/\s*\d{2,4})*(?:빈)?|(?<![\d.])\d{2}(?:\s*[/,]\s*\d{2})+(?:빈)?', '', s)
+    s = re.sub(r'(?<=[\s가-힣])\d{2}$', '', s.strip())  # 끝에 붙은 '21', '샤도네이23'
+    s = re.sub(r'750\s*ml', '', s, flags=re.I)
     s = s.lower()
     for a, b in SPELL: s = s.replace(a, b)
     return re.sub(r'[\s,·\-./&\'’()]', '', s)
@@ -69,15 +70,16 @@ def norm(name):
 
 def display(name):
     s = re.sub(r'\s*\((?:R\.?P|R,P|W\.?S|J\.?S|[\'’]?\d|※)[^)]*\)', '', name)
-    s = re.sub(r'\s*(?<![\d.])(?:19|20)\d{2}(?:\s*/\s*\d{2,4})*(?:빈)?|\s*(?<![\d.])\d{2}(?:\s*/\s*\d{2})+(?:빈)?', '', s)
-    return re.sub(r'\s+\d{2}$', '', s.strip()).strip()
+    s = re.sub(r'\s*(?<![\d.])(?:19|20)\d{2}(?:\s*/\s*\d{2,4})*(?:빈)?|\s*(?<![\d.])\d{2}(?:\s*[/,]\s*\d{2})+(?:빈)?', '', s)
+    s = re.sub(r'\s*750\s*ml', '', s, flags=re.I)
+    return re.sub(r'(?:\s+|(?<=[가-힣]))\d{2}$', '', s.strip()).strip()
 
 
 def vintages(name):
     """상품명에 적힌 빈티지 -> 연도 목록. '21/23' -> ['2021', '2023'], '2022' -> ['2022'], 없으면 []"""
     s = re.sub(r'\([^)]*\)', '', name)
     m = re.search(r'(?<![\d.])((?:19|20)\d{2}|\d{2})(?:\s*[/,]\s*(?:(?:19|20)\d{2}|\d{2}))+(?:빈)?|(?<![\d.])(?:19|20)\d{2}(?![\d.]|L|ml)', s)
-    if not m: m = re.search(r'(?<=\s)(\d{2})$', s.strip())
+    if not m: m = re.search(r'(?<=[\s가-힣])(\d{2})$', s.strip())
     if not m: return []
     out = []
     for y in re.findall(r'\d{2,4}', m.group(0)):
@@ -143,6 +145,7 @@ for ev, SECTIONS in EVENTS.items():
     open(f'{ROOT}/data/{ev}.js', 'w').write(f"(window.WINE_DB = window.WINE_DB || {{}})['{ev}'] = " + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')
     for w in items:
         x = wines.setdefault(w['k'], {'n': display(w['n']), 'co': w['co'], 't': w['t'], 'r': w['r'], 'g': w['g'], 'h': []})
+        if wid(norm(w['n'])) == w['k'] and not x.get('_c'): x['n'], x['_c'] = display(w['n']), 1  # 대표 이름은 병합 대상 쪽 표기
         for v in vintages(w['n']) or ['']:  # '21/23' 은 2021, 2023 두 줄로 (가격은 같음)
             x['h'].append([ev, w['id'], w['n'], label[w['s']], w['p'], w['c'], w['e'], v])
     print(ev, len(items), 'items')
@@ -185,6 +188,7 @@ for store, month in CVS:
     label = {v: l for l, v in secs.items()}
     for w in items:
         x = wines.setdefault(w['k'], {'n': display(w['n']), 'co': w['co'], 't': w['t'], 'r': w['r'], 'g': w['g'], 'h': []})
+        if wid(norm(w['n'])) == w['k'] and not x.get('_c'): x['n'], x['_c'] = display(w['n']), 1  # 대표 이름은 병합 대상 쪽 표기
         for v in vintages(w['n']) or ['']:
             x['h'].append([ev, w['id'], w['n'], label[w['s']], w['p'], w['c'], w['e'], v])
     print(ev, len(items), 'items', f'(연결 안 됨 {missing})' if missing else '')
@@ -212,10 +216,12 @@ for store, month in SHOPS:
     label = {v: l for l, v in secs.items()}
     for w in items:
         x = wines.setdefault(w['k'], {'n': display(w['n']), 'co': w['co'], 't': w['t'], 'r': w['r'], 'g': w['g'], 'h': []})
+        if wid(norm(w['n'])) == w['k'] and not x.get('_c'): x['n'], x['_c'] = display(w['n']), 1  # 대표 이름은 병합 대상 쪽 표기
         for v in vintages(w['n']) or ['']:
             x['h'].append([ev, w['id'], w['n'], label[w['s']], w['p'], w['c'], w['e'], v])
     print(ev, len(items), 'items')
 
+for x in wines.values(): x.pop('_c', None)
 open(f'{ROOT}/data/wines.js', 'w').write('window.WINE_INDEX = ' + json.dumps(wines, ensure_ascii=False, separators=(',', ':')) + ';\n')
 evs = collections.Counter(len({h[0] for h in x['h']}) for x in wines.values())
 print(len(wines), 'wines;', 'by number of events:', dict(evs))
